@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EEG Explorer — vom Sinus zum Brain-Computer-Interface</title>
+<meta name="description" content="Interaktives Lernspiel zum EEG: 18 anklickbare Simulationen von der Sinuswelle bis zum Brain-Computer-Interface, mit Quellen und verteiltem Wiederholen.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span> EEG&nbsp;Explorer</div>
+  <nav class="tabs" id="tabs">
+    <button class="tab" data-route="lernpfad">Lernpfad</button>
+    <button class="tab" data-route="wiederholen">Wiederholen <span id="dueBadge"></span></button>
+    <button class="tab" data-route="quellen">Quellen</button>
+    <button class="tab" data-route="ueber">Didaktik</button>
+  </nav>
+  <div class="xp" id="xpBox"></div>
+</header>
+<div class="app">
+  <aside class="side" id="side"></aside>
+  <main class="main" id="main"></main>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/widgets.js"></script>
+<script src="js/sources.js"></script>
+<script src="js/modules-grundlagen.js"></script>
+<script src="js/modules-messtechnik.js"></script>
+<script src="js/modules-rhythmen.js"></script>
+<script src="js/modules-erp.js"></script>
+<script src="js/modules-anwendung.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
