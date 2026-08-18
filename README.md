@@ -1,10 +1,12 @@
 # EEG Explorer
 
+**▶ Demo: https://mendeltem.github.io/EEG/**
+
 Ein interaktives Lernspiel zum Elektroenzephalogramm — von der einzelnen Sinuswelle
 bis zum Brain-Computer-Interface. Alles läuft im Browser, ohne Server-Backend,
 ohne externe Abhängigkeiten, ohne Tracking.
 
-**Start:** `index.html` im Browser öffnen. Fertig.
+**Lokal starten:** `index.html` im Browser öffnen. Fertig.
 
 ---
 
